@@ -24,28 +24,19 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 3. Set Up Environment Variables
-Create a `.env` file in the project root (or set environment variables in your system):
-```
-# .env
-# (Optional) Add any required environment variables here
-# Example: GOOGLE_API_KEY=your_google_api_key
-```
-
-### 4. Start Temporal Server (Required)
+### 3. Start Temporal Server (Required)
 You need a running Temporal server. The easiest way is via Docker:
 ```
-docker run --rm -d -p 7233:7233 --name temporal \
-  temporalio/auto-setup:latest
+temporal server start-dev
 ```
 
-### 5. Start the Worker
+### 4. Start the Worker
 In one terminal, run:
 ```
 python worker.py
 ```
 
-### 6. Launch the Streamlit App
+### 5. Launch the Streamlit App
 In another terminal, run:
 ```
 streamlit run streamlit_app.py
