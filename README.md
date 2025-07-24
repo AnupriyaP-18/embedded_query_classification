@@ -13,7 +13,6 @@ This project is an AI-powered assistant for classifying travel and restaurant qu
 ### 1. Clone the Repository
 ```
 git clone <your-repo-url>
-cd restaurant - Copy
 ```
 
 ### 2. Install Python Dependencies
