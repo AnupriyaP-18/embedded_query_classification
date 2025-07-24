@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+temporalio
+scikit-learn
+sentence-transformers
+numpy
+pyyaml 
