@@ -4,4 +4,6 @@ temporalio
 scikit-learn
 sentence-transformers
 numpy
-pyyaml 
+pyyaml
+pandas
+openpyxl  

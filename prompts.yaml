@@ -15,6 +15,8 @@ classification:
       - "One-day tour of Lisbon – any ideas?"
     restaurant_recommendation:
       - "Where should I eat in Paris?"
+      - "Best place for snacks"
+      - "Best spot for tea"
       - "Suggest good restaurants in Bangalore for clients."
       - "Vegetarian restaurants in San Francisco?"
       - "Quiet upscale Indian restaurant in Delhi?"
@@ -28,6 +30,7 @@ classification:
     other:
       - "Hello."
       - "What's the weather in Zurich?"
+      - "What is the best cuisine in India?"
       - "Tell me something fun."
       - "Is there a time zone difference between NYC and London?"
       - "blah blah"

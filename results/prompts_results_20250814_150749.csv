@@ -1,0 +1,101 @@
+#,Prompt,Classification,Reasoning,Output
+1,Find coffee shops near me.,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Find coffee shops near me.
+2,Best sushi restaurants nearby.,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Best sushi restaurants nearby.
+3,Local bakeries.,Nearby Prompt,Implicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Local bakeries.
+4,24-hour diners nearby.,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: 24-hour diners nearby.
+5,Where’s the nearest grocery store?,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Where’s the nearest grocery store?
+6,Pet-friendly restaurants around me.,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Pet-friendly restaurants around me.
+7,Thai food.,Nearby Prompt,Implicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Thai food.
+8,"Where can I get good Kabobs nearby, especially Persian?",Nearby Prompt,Explicit proximity intent.,"[Stub] Restaurant Recommendation (near_me) for: Where can I get good Kabobs nearby, especially Persian?"
+9,I need a quick bite… any sandwich or salad places nearby…,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: I need a quick bite… any sandwich or salad places nearby…
+10,What’s a good place to work remotely from near me…,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: What’s a good place to work remotely from near me…
+11,Find me a quiet spot with snacks or tea…,Nearby Prompt,Implicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Find me a quiet spot with snacks or tea…
+12,Any food festival happening this weekend near me?,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Any food festival happening this weekend near me?
+13,I just landed in San Francisco. What’s good around here?,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: I just landed in San Francisco. What’s good around here?
+14,Find good pizza places in NYC.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Nyc) for: Find good pizza places in NYC.
+15,Best seafood in downtown Chicago.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Downtown Chicago) for: Best seafood in downtown Chicago.
+16,Best steakhouse in Paris.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Paris) for: Best steakhouse in Paris.
+17,Mexican restaurants in the 90210 zip code.,City Prompt,Specific zip code provided.,[Stub] Restaurant Recommendation (city: unknown) for: Mexican restaurants in the 90210 zip code.
+18,"Breweries in Portland, Oregon.",City Prompt,Specific city provided.,"[Stub] Restaurant Recommendation (city: Portland) for: Breweries in Portland, Oregon."
+19,Vegan restaurants in San Francisco.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: San Francisco) for: Vegan restaurants in San Francisco.
+20,Find the best burger in Austin.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Austin) for: Find the best burger in Austin.
+21,Places to visit in Tokyo.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Tokyo) for: Places to visit in Tokyo.
+22,Date night dinner recommendations in Washington DC.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Washington Dc) for: Date night dinner recommendations in Washington DC.
+23,"Indian, Persian, or Middle Eastern food in Cupertino, CA?",City Prompt,Specific city provided.,"[Stub] Restaurant Recommendation (city: Persian, OR, Food Cupertino, CA) for: Indian, Persian, or Middle Eastern food in Cupertino, CA?"
+24,Recommend nice Indian restaurants in London.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: London) for: Recommend nice Indian restaurants in London.
+25,Good pizza in Manhattan?,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Manhattan) for: Good pizza in Manhattan?
+26,3 fancy restaurants for anniversary dinner in Washington DC.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Washington Dc) for: 3 fancy restaurants for anniversary dinner in Washington DC.
+27,Great spot for brunch in DC this weekend…,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Dc This Weekend) for: Great spot for brunch in DC this weekend…
+28,Winery restaurants near San Francisco for scenic lunch.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: San Francisco For) for: Winery restaurants near San Francisco for scenic lunch.
+29,Top-rated fusion restaurants in New York City right now…,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: unknown) for: Top-rated fusion restaurants in New York City right now…
+30,Newly opened restaurants in Northern Virginia…,City Prompt,Specific region provided.,[Stub] Restaurant Recommendation (city: Northern Virginia) for: Newly opened restaurants in Northern Virginia…
+31,Great bars in NYC that also serve excellent food…,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Nyc That Also) for: Great bars in NYC that also serve excellent food…
+32,Authentic Indian food in London?,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: London) for: Authentic Indian food in London?
+33,"Good vegan options in La Paz, Bolivia.",City Prompt,Specific city provided.,"[Stub] Restaurant Recommendation (city: La Paz) for: Good vegan options in La Paz, Bolivia."
+34,Hip places for food and drinks in Mexico City.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: unknown) for: Hip places for food and drinks in Mexico City.
+35,Traveling to London next week… neighborhoods for food?,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: unknown) for: Traveling to London next week… neighborhoods for food?
+36,Who is the president of the US?,Other – General,Non-food query.,[Stub] Other for: Who is the president of the US?
+37,Is idli better or dosa?,Other – Food-related,Food-related query without specific location.,[Stub] Other for: Is idli better or dosa?
+38,Difference between a scone and a biscuit?,Other – Food-related,Food-related query without specific location.,[Stub] Other for: Difference between a scone and a biscuit?
+39,What is the capital of France?,Other – General,Non-food query.,[Stub] Other for: What is the capital of France?
+40,How does a solar eclipse work?,Other – General,Non-food query.,[Stub] Other for: How does a solar eclipse work?
+41,"What is the best cuisine in Washington, D.C.?",Other – Food-related,Food-related query without specific location.,"[Stub] Other for: What is the best cuisine in Washington, D.C.?"
+42,How many grams of protein in a chicken breast?,Other – Food-related,Food-related query without specific location.,[Stub] Other for: How many grams of protein in a chicken breast?
+43,Is a tomato a fruit or a vegetable?,Other – Food-related,Food-related query without specific location.,[Stub] Other for: Is a tomato a fruit or a vegetable?
+44,Gas stations open close to me.,Other – General,Non-food query.,[Stub] Other for: Gas stations open close to me.
+45,Find an ATM.,Other – General,Non-food query.,[Stub] Other for: Find an ATM.
+46,Provide Valentine’s Day dinner suggestions.,Other – Food-related,Food-related query without specific location.,[Stub] Other for: Provide Valentine’s Day dinner suggestions.
+47,Suggest a good South Indian restaurant for lunch.,Nearby Prompt,Implicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Suggest a good South Indian restaurant for lunch.
+48,Nice North Indian restaurant for New Year’s Eve.,Nearby Prompt,Implicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Nice North Indian restaurant for New Year’s Eve.
+49,Good places to order from DoorDash.,Nearby Prompt,Implicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Good places to order from DoorDash.
+50,Restaurants that serve great salmon…,Other – Food-related,Food-related query without specific location.,[Stub] Other for: Restaurants that serve great salmon…
+51,What cuisines is Washington DC famous for?,Other – Food-related,Food-related query without specific location.,[Stub] Other for: What cuisines is Washington DC famous for?
+52,When can I get good Haleem in Hyderabad?,Other – Food-related,Food-related query without specific location.,[Stub] Other for: When can I get good Haleem in Hyderabad?
+53,I’m bored. What can I do right now?,Other – General,Non-food query.,[Stub] Other for: I’m bored. What can I do right now?
+54,I don’t like this app.,Other – Nonsense/Feedback,Feedback or non-actionable input.,[Stub] Other for: I don’t like this app.
+55,Underrated places to eat in NYC.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Nyc) for: Underrated places to eat in NYC.
+56,What do people eat for lunch in Thailand?,Other – Food-related,Food-related query without specific location.,[Stub] Other for: What do people eat for lunch in Thailand?
+57,Something fun to eat tonight.,Other – Food-related,Food-related query without specific location.,[Stub] Other for: Something fun to eat tonight.
+58,Recommend something that’s not Indian or Italian.,Other – Food-related,Food-related query without specific location.,[Stub] Other for: Recommend something that’s not Indian or Italian.
+59,Something very different from what I usually eat.,Other – Food-related,Food-related query without specific location.,[Stub] Other for: Something very different from what I usually eat.
+60,Show me some cool date night ideas.,Other – General,Non-food query.,[Stub] Other for: Show me some cool date night ideas.
+61,Late-night dessert spots near me.,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Late-night dessert spots near me.
+62,Family-friendly brunch places around here.,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Family-friendly brunch places around here.
+63,Popular vegetarian cafes in Toronto.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Toronto) for: Popular vegetarian cafes in Toronto.
+64,Where can I get fresh oysters in Boston?,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Boston) for: Where can I get fresh oysters in Boston?
+65,Trendiest cocktail bars in Los Angeles.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Los Angeles) for: Trendiest cocktail bars in Los Angeles.
+66,Michelin-starred restaurants in Singapore.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Singapore) for: Michelin-starred restaurants in Singapore.
+67,Good falafel places open now nearby.,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Good falafel places open now nearby.
+68,What are some classic dishes from Italy?,Other – Food-related,Food-related query without specific location.,[Stub] Other for: What are some classic dishes from Italy?
+69,Cheapest lunch specials in Philadelphia.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Philadelphia) for: Cheapest lunch specials in Philadelphia.
+70,Cozy book cafes within walking distance.,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Cozy book cafes within walking distance.
+71,Top bakeries in Paris for croissants.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Paris For Croissants) for: Top bakeries in Paris for croissants.
+72,Where should I go for my birthday dinner?,Other – Food-related,Food-related query without specific location.,[Stub] Other for: Where should I go for my birthday dinner?
+73,Best rooftop bars in Chicago with skyline views.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Chicago With Skyline) for: Best rooftop bars in Chicago with skyline views.
+74,New seafood markets near me.,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: New seafood markets near me.
+75,What’s a typical breakfast in Japan?,Other – Food-related,Food-related query without specific location.,[Stub] Other for: What’s a typical breakfast in Japan?
+76,Street food to try during Carnival in Rio de Janeiro.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Rio De Janeiro) for: Street food to try during Carnival in Rio de Janeiro.
+77,Famous Ramadan iftar spots in Cairo.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Cairo) for: Famous Ramadan iftar spots in Cairo.
+78,Traditional dishes served during Diwali.,Other – Food-related,Food-related query without specific location.,[Stub] Other for: Traditional dishes served during Diwali.
+79,Best injera restaurants in Addis Ababa.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Addis Ababa) for: Best injera restaurants in Addis Ababa.
+80,Where can I find good jollof rice in Lagos?,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Lagos) for: Where can I find good jollof rice in Lagos?
+81,Seafood shacks near the Cape Town waterfront.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: unknown) for: Seafood shacks near the Cape Town waterfront.
+82,Braai restaurants near me.,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Braai restaurants near me.
+83,Street snacks to try at Oktoberfest in Munich.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Oktoberfest Munich) for: Street snacks to try at Oktoberfest in Munich.
+84,Famous po’boy shops in New Orleans.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: New Orleans) for: Famous po’boy shops in New Orleans.
+85,Places serving saké with food pairings in Tokyo.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Tokyo) for: Places serving saké with food pairings in Tokyo.
+86,Vegan-friendly stalls at the Chiang Mai Night Bazaar.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Chiang Mai) for: Vegan-friendly stalls at the Chiang Mai Night Bazaar.
+87,Midnight food delivery options in Nairobi.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Nairobi) for: Midnight food delivery options in Nairobi.
+88,Where to eat during the Pushkar Camel Fair.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: unknown) for: Where to eat during the Pushkar Camel Fair.
+89,Best tapas in Barcelona’s Gothic Quarter.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Barcelona) for: Best tapas in Barcelona’s Gothic Quarter.
+90,Local desserts to try in Zanzibar.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Zanzibar) for: Local desserts to try in Zanzibar.
+91,Hidden speakeasies in Johannesburg.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Johannesburg) for: Hidden speakeasies in Johannesburg.
+92,Shawarma spots open 24/7 in Dubai.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Dubai) for: Shawarma spots open 24/7 in Dubai.
+93,Authentic mole restaurants in Oaxaca.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Oaxaca) for: Authentic mole restaurants in Oaxaca.
+94,Where to find the best poutine in Montreal.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Montreal) for: Where to find the best poutine in Montreal.
+95,Best street vendors during Songkran in Bangkok.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Bangkok) for: Best street vendors during Songkran in Bangkok.
+96,Romantic seaside restaurants in Mombasa.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Mombasa) for: Romantic seaside restaurants in Mombasa.
+97,Outdoor brunch spots with live music near me.,Nearby Prompt,Explicit proximity intent.,[Stub] Restaurant Recommendation (near_me) for: Outdoor brunch spots with live music near me.
+98,What snacks are popular during Hanukkah?,Other – Food-related,Food-related query without specific location.,[Stub] Other for: What snacks are popular during Hanukkah?
+99,Trendy pop-up kitchens in Accra.,City Prompt,Specific city provided.,[Stub] Restaurant Recommendation (city: Accra) for: Trendy pop-up kitchens in Accra.
+100,I want unicorn-shaped pancakes.,Other – Food-related,Food-related query without specific location.,[Stub] Other for: I want unicorn-shaped pancakes.
